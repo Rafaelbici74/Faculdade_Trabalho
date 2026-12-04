@@ -142,16 +142,18 @@ O arquivo `api.http` contém testes manuais das rotas. No VS Code, use a extens�
 - Testes unitários das validações:
 
   ```bash
-  node --test server/validacao.test.js
+  pnpm test
   ```
 
-  A suíte foi criada, mas ainda precisa ser executada em ambiente autorizado. Neste computador, o Device Guard está bloqueando `node.exe` e `vp.exe`; solicite liberação ao administrador ou use um computador onde Node.js/Vite+ seja permitido. Não desative nem tente contornar essa política.
+  Resultado esperado: 6 testes aprovados, sem falhas.
 
 - Geracao da versao de producao:
 
   ```bash
   vp build
   ```
+
+  Na última validação, `vp check`, `pnpm test` e `vp build` foram executados com sucesso. A API também respondeu com `status: ok` e `banco: ok`, e a página inicial exibiu o status da API.
 
 ## Banco de dados - Atividade 2
 
