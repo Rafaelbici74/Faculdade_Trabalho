@@ -2,6 +2,10 @@ const FORMATO_EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const FORMATO_DATA = /^\d{4}-\d{2}-\d{2}$/;
 
 export function validarDoador(dados = {}) {
+  if (!dados || typeof dados !== "object" || Array.isArray(dados)) {
+    return "Dados do doador inválidos";
+  }
+
   const { nome, email, telefone } = dados;
 
   if (typeof nome !== "string" || nome.trim() === "") {
@@ -20,6 +24,10 @@ export function validarDoador(dados = {}) {
 }
 
 export function validarDoacao(dados = {}) {
+  if (!dados || typeof dados !== "object" || Array.isArray(dados)) {
+    return "Dados da doação inválidos";
+  }
+
   const { id_doador, data_doacao, itens } = dados;
 
   if (!Number.isInteger(id_doador)) {
@@ -33,7 +41,12 @@ export function validarDoacao(dados = {}) {
   }
 
   for (const item of itens) {
-    if (!Number.isInteger(item.id_item)) {
+    if (
+      !item ||
+      typeof item !== "object" ||
+      Array.isArray(item) ||
+      !Number.isInteger(item.id_item)
+    ) {
       return "Cada item precisa de um id_item inteiro";
     }
     if (!Number.isInteger(item.quantidade) || item.quantidade < 1) {

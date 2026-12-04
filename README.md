@@ -23,7 +23,12 @@ conectadoa/
 
 ## Uso de agente de IA
 
-A arquitetura inicial do projeto e a criação dos commits foram automatizadas com auxílio de um agente personalizado do GitHub Copilot no VS Code. O código e as instruções foram verificados durante o desenvolvimento.
+A arquitetura inicial do projeto e a criação dos commits foram automatizadas com auxílio de um agente personalizado do GitHub Copilot no VS Code.
+
+## Relatório Final PIE II
+
+- [Relatório Final em PDF](./Relatorio_Final_PIE_II.pdf)
+- [Fonte editável em Markdown](./Relatorio_Final_PIE_II.md)
 
 ## Requisitos
 
@@ -133,6 +138,14 @@ O arquivo `api.http` contém testes manuais das rotas. No VS Code, use a extens�
   ```bash
   vp check
   ```
+
+- Testes unitários das validações:
+
+  ```bash
+  node --test server/validacao.test.js
+  ```
+
+  A suíte foi criada, mas ainda precisa ser executada em ambiente autorizado. Neste computador, o Device Guard está bloqueando `node.exe` e `vp.exe`; solicite liberação ao administrador ou use um computador onde Node.js/Vite+ seja permitido. Não desative nem tente contornar essa política.
 
 - Geracao da versao de producao:
 
