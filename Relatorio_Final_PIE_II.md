@@ -10,8 +10,6 @@
 
 Pré-requisitos: Git, Vite+, MySQL 8.4 e PowerShell no Windows. O arquivo `.env` deve ser criado a partir do `.env.example`; não publique o `.env`.
 
-**Observação deste ambiente:** o Device Guard está bloqueando `node.exe` e `vp.exe`. Para executar API, frontend e testes, use um computador/ambiente autorizado ou solicite liberação ao administrador. Não desative nem tente contornar a política.
-
 1. Clone o repositório e entre na pasta do projeto:
 
    ```powershell
@@ -58,6 +56,14 @@ Pré-requisitos: Git, Vite+, MySQL 8.4 e PowerShell no Windows. O arquivo `.env`
 
 6. Abra http://localhost:5173. A tela inicial mostra o status da API. As rotas podem ser testadas com o arquivo `api.http` e a extensão REST Client do VS Code.
 
+   Verificações automatizadas:
+
+   ```powershell
+   vp check
+   pnpm test
+   vp build
+   ```
+
 **Usuário de demonstração:** não se aplica. O projeto ainda não possui login nem contas de usuário.
 
 # 3. O que funciona e o que ficou pendente
@@ -68,6 +74,6 @@ Pré-requisitos: Git, Vite+, MySQL 8.4 e PowerShell no Windows. O arquivo `.env`
 | Rotas de doadores implementadas para listar, buscar, cadastrar, editar e excluir, com validação e respostas de erro. | Interface web para consultar itens e registrar/listar doações. |
 | Catálogo de itens e categorias disponível pela API. | Login, logout e autenticação. |
 | Rotas para consultar e registrar doações com vários itens em transação. | Proteção das rotas da API por autenticação. |
-| Schema recriado duas vezes sem erro; MySQL confirmou as cinco tabelas e os dados de exemplo: 4 doadores, 9 itens, 3 doações e 7 associações. | Executar a suíte unitária de validação (adicionada, mas ainda não executada devido ao bloqueio do runtime) e completar os testes de ponta a ponta do CRUD da API. |
-| Verificações manuais anteriores confirmaram health da API, listagens principais e cadastro de doação. | Interface responsiva e usabilidade do MVP ainda não foram implementadas nem avaliadas. |
+| Schema recriado duas vezes sem erro; MySQL confirmou as cinco tabelas e os dados de exemplo: 4 doadores, 9 itens, 3 doações e 7 associações. | Completar os testes de ponta a ponta do CRUD da API. |
+| `vp check` sem erros; 6 testes unitários aprovados; `vp build` concluído. A verificação local confirmou a página inicial e o health check da API com conexão ao banco. | Interface responsiva e usabilidade do MVP ainda não foram implementadas nem avaliadas. |
 
