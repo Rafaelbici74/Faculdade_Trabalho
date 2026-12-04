@@ -40,6 +40,8 @@ Pré-requisitos: Git, Vite+, MySQL 8.4 e PowerShell no Windows. O arquivo `.env`
    & $mysql -u root -h 127.0.0.1 --execute "SOURCE $seed"
    ```
 
+   **Atenção:** `schema.sql` recria o banco e apaga os dados existentes. Execute-o somente na configuração inicial ou se quiser recriar o banco.
+
 4. Inicie a API em um terminal na pasta `conectadoa`:
 
    ```powershell
@@ -76,4 +78,6 @@ Pré-requisitos: Git, Vite+, MySQL 8.4 e PowerShell no Windows. O arquivo `.env`
 | Rotas para consultar e registrar doações com vários itens em transação. | Proteção das rotas da API por autenticação. |
 | Schema recriado duas vezes sem erro; MySQL confirmou as cinco tabelas e os dados de exemplo: 4 doadores, 9 itens, 3 doações e 7 associações. | Completar os testes de ponta a ponta do CRUD da API. |
 | `vp check` sem erros; 6 testes unitários aprovados; `vp build` concluído. A verificação local confirmou a página inicial e o health check da API com conexão ao banco. | Interface responsiva e usabilidade do MVP ainda não foram implementadas nem avaliadas. |
+
+**Observação sobre a Atividade 1:** o link do repositório está nos comentários da atividade. Peço, por gentileza, que verifique a entrega e, se possível, reconsidere a nota atribuída.
 
