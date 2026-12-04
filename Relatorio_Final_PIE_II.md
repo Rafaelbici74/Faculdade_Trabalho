@@ -1,4 +1,6 @@
-# 1. Identificação
+# RELATÓRIO FINAL - PIE II
+
+## 1 IDENTIFICAÇÃO
 
 | Campo | Informação |
 |---|---|
@@ -6,7 +8,7 @@
 | ONG/Empresa | ConectaDoa |
 | Link do repositório | https://github.com/Rafaelbici74/Faculdade_Trabalho |
 
-# 2. Como rodar o projeto
+## 2 COMO RODAR O PROJETO
 
 Pré-requisitos: Git, Vite+, MySQL 8.4 e PowerShell no Windows. O arquivo `.env` deve ser criado a partir do `.env.example`; não publique o `.env`.
 
@@ -68,7 +70,7 @@ Pré-requisitos: Git, Vite+, MySQL 8.4 e PowerShell no Windows. O arquivo `.env`
 
 **Usuário de demonstração:** não se aplica. O projeto ainda não possui login nem contas de usuário.
 
-# 3. O que funciona e o que ficou pendente
+## 3 O QUE FUNCIONA E O QUE FICOU PENDENTE
 
 | Funciona | Pendente |
 |---|---|
